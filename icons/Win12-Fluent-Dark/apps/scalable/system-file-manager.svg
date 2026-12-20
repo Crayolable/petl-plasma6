@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="goldFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd666"/>
+      <stop offset="100%" stop-color="#eab026"/>
+    </linearGradient>
+    <linearGradient id="claspBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c8ae5"/>
+      <stop offset="100%" stop-color="#145eb0"/>
+    </linearGradient>
+  </defs>
+  <!-- Golden File Manager Folder with Royal-Blue Clasp -->
+  <path d="M 6,14 A 5,5 0 0 1 11,9 L 23.5,9 A 5,5 0 0 1 27.3,10.8 L 30.2,14.2 A 3,3 0 0 0 32.5,15.3 L 53,15.3 A 5,5 0 0 1 58,20.3 L 58,50 A 5,5 0 0 1 53,55 L 11,55 A 5,5 0 0 1 6,50 Z" fill="#c98e1a"/>
+  <rect x="6" y="19" width="52" height="36" rx="5" fill="url(#goldFront)"/>
+  <rect x="7" y="19.5" width="50" height="1" rx="0.5" fill="#ffffff" fill-opacity="0.45"/>
+  <!-- Signature Blue Bottom Clasp -->
+  <path d="M 19,55 L 19,45 A 4,4 0 0 1 23,41 L 41,41 A 4,4 0 0 1 45,45 L 45,55 Z" fill="url(#claspBlue)"/>
+  <rect x="25" y="46.5" width="14" height="2.4" rx="1.2" fill="#0d3b75"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="win12-start-grad" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="27" y2="29">
+      <stop id="stop-hi" offset="0%" stop-color="#8cdbff"/>
+      <stop id="stop-mid" offset="52%" stop-color="#4cc2ff"/>
+      <stop id="stop-lo" offset="100%" stop-color="#1978c8"/>
+    </linearGradient>
+  </defs>
+  <path d="M 15.39 14.17 Q 16.00 14.52 16.61 14.17 L 21.81 11.17 Q 26.27 8.59 21.81 6.02 L 16.94 3.21 Q 16.00 2.66 15.06 3.21 L 10.19 6.02 Q 5.73 8.59 10.19 11.17 Z M 17.89 16.39 Q 17.28 16.74 17.28 17.44 L 17.28 23.45 Q 17.28 28.60 21.74 26.02 L 26.61 23.21 Q 27.55 22.67 27.55 21.58 L 27.55 15.96 Q 27.55 10.81 23.09 13.38 Z M 14.72 17.44 Q 14.72 16.74 14.11 16.39 L 8.91 13.38 Q 4.45 10.81 4.45 15.96 L 4.45 21.58 Q 4.45 22.67 5.39 23.21 L 10.26 26.02 Q 14.72 28.60 14.72 23.45 Z" fill="url(#win12-start-grad)"/>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns4="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" viewBox="0 0 22 22" id="svg" version="1.1" ns1:version="0.91 r13725" width="100%" height="100%" ns2:docname="printer.svg">
+  <defs id="defs81">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+      }
+      .ColorScheme-Highlight {
+        color:#3daee9;
+      }
+      .ColorScheme-ViewText {
+        color:#31363b;
+      }
+      .ColorScheme-ViewBackground {
+        color:#fcfcfc;
+      }
+      .ColorScheme-ViewHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ViewFocus{
+        color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#eff0f1;
+      }
+      .ColorScheme-ButtonHover {
+        color:#93cee9;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#3daee9;
+      }
+    </style>
+  </defs>
+  <metadata id="metadata34">
+    <rdf:RDF>
+      <ns4:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </ns4:Work>
+    </rdf:RDF>
+  </metadata>
+  <ns2:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" ns1:pageopacity="0" ns1:pageshadow="2" ns1:window-width="2560" ns1:window-height="955" id="namedview32" showgrid="true" ns1:zoom="16.568182" ns1:cx="-6.6095216" ns1:cy="12.679308" ns1:window-x="0" ns1:window-y="35" ns1:window-maximized="1" ns1:current-layer="svg" borderlayer="true" showguides="true" ns1:guide-bbox="true" ns1:snap-bbox="true" ns1:showpageshadow="false">
+    <ns1:grid type="xygrid" id="grid3060" empspacing="5" visible="true" enabled="true" snapvisiblegridlinesonly="true" />
+    <ns2:guide position="-32,31.999996" orientation="32.000011,0" id="guide4141" />
+    <ns2:guide position="-32,-1.5258789e-05" orientation="0,32" id="guide4143" />
+    <ns2:guide position="0,-1.5258789e-05" orientation="-32.000011,0" id="guide4145" />
+    <ns2:guide position="0,31.999996" orientation="0,-32" id="guide4147" />
+    <ns2:guide position="-28,27.999996" orientation="24.000011,0" id="guide4149" />
+    <ns2:guide position="-28,3.9999847" orientation="0,24" id="guide4151" />
+    <ns2:guide position="-4,3.9999847" orientation="-24.000011,0" id="guide4153" />
+    <ns2:guide position="-4,27.999996" orientation="0,-24" id="guide4155" />
+  </ns2:namedview>
+  <g id="22-22-printer" transform="translate(0,-2)">
+    <rect y="2" x="0" height="22" width="22" id="rect3009" style="fill:currentColor;fill-opacity:0;stroke:none" class="ColorScheme-Background" />
+    <g transform="translate(11.000,13.000) scale(1.18) translate(-11.000,-13.000)"><path id="rect3007" transform="translate(0,2)" d="m 6,3 0,1 0,3 -2,0 -1,0 0,1 0,6 0,1 2,0 0,1 1,0 0,2 0,1 1,0 8,0 1,0 0,-3 1,0 0,-1 2,0 0,-1 0,-7 -1,0 -2,0 0,-4 -1,0 -8,0 -1,0 z m 1,1 8,0 0,4 -8,0 0,-4 z m -3,4 1,0 0,1 12,0 0,-1 1,0 0,6 -1,0 0,-2 -1,0 -11,0 0,1 0,1 -1,0 0,-6 z m 10,2 0,1 3,0 0,-1 -3,0 z m -7,3 8,0 0,5 -8,0 0,-5 z m 1,1 0,1 6,0 0,-1 -6,0 z m 0,2 0,1 6,0 0,-1 -6,0 z" style="fill:currentColor;fill-opacity:1;stroke:none" ns1:connector-curvature="0" class="ColorScheme-Text" />
+  </g></g>
+  <g id="printer">
+    <path id="rect4172" d="m -23,-6 0,1 0,5 -4,0 -0.484375,0 L -28,0 l 0,11 0,1 1,0 2,0 0,1 2,0 0,5 1,0 6,0 6,0 1,0 0,-5 2,0 0,-1 2,0 1,0 0,-1 L -4,0 -4.515625,0 -5,0 l -4,0 0,-5 0,-1 -7,0 -7,0 z m 1,1 6,0 6,0 0,5 0,1 -6,0 -6,0 0,-1 0,-5 z m -5,6 2,0 0,1 9,0 9,0 0,-1 2,0 0,10 -2,0 0,-3 -3,0 -6,0 -6,0 -3,0 0,3 -2,0 0,-10 z m 17,3 0,2 4,0 0,-2 -4,0 z m -12,5 6,0 6,0 0,2 0,1 0,5 -6,0 -6,0 0,-5 0,-1 0,-2 z m 1,2 0,1 5,0 5,0 0,-1 -5,0 -5,0 z m 0,3 0,1 5,0 5,0 0,-1 -5,0 -5,0 z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" ns1:connector-curvature="0" class="ColorScheme-Text" />
+    <rect y="-10" x="-32" height="32" width="32" id="rect4208" style="opacity:1;fill:none;fill-opacity:1;stroke:none" />
+  </g>
+</svg>

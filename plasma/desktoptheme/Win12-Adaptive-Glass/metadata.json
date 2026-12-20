@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Description": "Ultra-translucent clear frosted glass Plasma 6 variant of Midnight Glass Adaptive for the taskbar and Start Menu.",
+        "Id": "Win12-Adaptive-Glass",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Adaptive (Glass)",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "5.0"
+}

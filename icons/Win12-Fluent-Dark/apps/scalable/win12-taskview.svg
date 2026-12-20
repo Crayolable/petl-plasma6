@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="glassFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#dce4f2" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="slateBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#52565e"/>
+      <stop offset="100%" stop-color="#35383f"/>
+    </linearGradient>
+  </defs>
+  <!-- Glassmorphic overlapping squares Task View icon -->
+  <rect x="10" y="22" width="32" height="32" rx="6" fill="url(#slateBack)"/>
+  <rect x="22" y="10" width="32" height="32" rx="6" fill="url(#glassFront)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
+</svg>

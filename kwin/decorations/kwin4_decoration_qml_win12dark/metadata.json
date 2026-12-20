@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Description": "Dark QML window decoration with uniform 1px borders and 12px rounded top corners that square off when maximized or tiled.",
+        "Id": "kwin4_decoration_qml_win12dark",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Dark (QML)",
+        "Version": "1.0.0"
+    },
+    "X-KWin-Config-TranslationDomain": "aurorae"
+}

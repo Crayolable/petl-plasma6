@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><style type="text/css" id="current-color-scheme">.ColorScheme-Highlight { color: #4cc2ff; } .ColorScheme-Text { color: #f2f6ff; }</style></defs>
+  <path d="M 10,22 L 16,14 L 48,14 L 54,22 L 54,46 A 5,5 0 0 1 49,51 L 15,51 A 5,5 0 0 1 10,46 Z" fill="#334155" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="10" y="34" width="44" height="17" rx="4" fill="#1e293b" stroke="#cbd5e1" stroke-opacity="0.45" stroke-width="1.8"/>
+  <circle cx="44" cy="42.5" r="3" style="fill:currentColor" class="ColorScheme-Highlight"/>
+  <rect x="16" y="41" width="16" height="3" rx="1.5" fill="#94a3b8" fill-opacity="0.7"/>
+</svg>

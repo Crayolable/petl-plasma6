@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Category": "",
+        "Description": "Dark frosted-glass Global Theme for Bazzite (KDE Plasma 6 + Kvantum, zero other third-party dependencies).",
+        "Id": "com.win12.dark.desktop",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Dark",
+        "Version": "1.0.0"
+    }
+}

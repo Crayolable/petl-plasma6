@@ -1,0 +1,144 @@
+/* Scoped Dolphin layout and surface styling (preserves Kvantum elsewhere) */
+
+/* Places sidebar */
+QDockWidget#placesDock > QWidget {
+    padding-top: 6px;
+    padding-right: 8px;
+    padding-bottom: 8px;
+    padding-left: 10px;
+    background-color: #222222;
+}
+
+QDockWidget#placesDock QAbstractScrollArea {
+    background: transparent;
+    border: none;
+}
+
+/* Information / preview panel (F11) */
+QDockWidget#infoDock > QWidget {
+    padding: 14px 16px 14px 16px;
+    background-color: #1e1e1e;
+    border-left: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+QDockWidget#infoDock QAbstractScrollArea,
+QDockWidget#infoDock QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+/* Nub-free 1px dividers */
+QMainWindow::separator,
+QSplitter::handle {
+    background: rgba(255, 255, 255, 0.07);
+    width: 1px;
+    height: 1px;
+}
+
+/* Navigation and address toolbar */
+QToolBar#mainToolBar {
+    background-color: #202020;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 4px 10px 4px 6px;
+    spacing: 4px;
+}
+
+QToolBar > QToolButton#qt_toolbar_ext_button {
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    margin: 0px;
+    padding: 2px 9px 2px 0px;
+}
+
+QToolBar > QToolButton#qt_toolbar_ext_button:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+QToolBar > QToolButton#qt_toolbar_ext_button:pressed,
+QToolBar > QToolButton#qt_toolbar_ext_button:checked {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Wide Borderless 8px Rounded Address Bar */
+KUrlNavigator {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: none;
+    border-radius: 8px;
+    margin: 0px 4px;
+    min-width: 120px;
+    min-height: 28px;
+    max-height: 30px;
+}
+
+KUrlNavigator:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border: none;
+}
+
+/* Flat file list canvas */
+QAbstractItemView,
+DolphinView {
+    alternate-background-color: #191919;
+}
+
+/* No frame around the file view: the toolbar, sidebar divider, status bar
+   and window border already outline it, so a frame here doubles the lines */
+KItemListContainer {
+    border: none;
+}
+
+/* Slim Unified Bottom Status Bar (Item Count + Zoom Slider) */
+DolphinStatusBar {
+    background-color: #1c1c1c;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    min-height: 28px;
+    padding: 0px 14px;
+}
+
+/* Thin Accent Capacity Bars in Sidebar & Status Bar */
+QProgressBar {
+    background-color: rgba(255, 255, 255, 0.10);
+    border: none;
+    border-radius: 2px;
+    max-height: 4px;
+}
+
+QProgressBar::chunk {
+    background-color: palette(highlight);
+    border-radius: 2px;
+}
+
+/* Free-space meter in the status bar. While a stylesheet is active,
+   KCapacityBar cannot reach the widget style and falls back to a dark,
+   smudged legacy drawing with no visible fill. Hide it; the "GiB free"
+   button next to it stays and still opens the disk usage menu. */
+KCapacityBar {
+    min-width: 0px;
+    max-width: 0px;
+}
+
+/* "GiB free" button. Dolphin gives it a fixed height of one text line, which
+   is less than the style's button padding needs, so the text was clipped at
+   the bottom. Flat, low-padding button that fits the line. */
+StatusBarSpaceInfo QToolButton {
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    margin: 0px;
+    padding: 0px 6px;
+}
+
+StatusBarSpaceInfo QToolButton:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+StatusBarSpaceInfo QToolButton:pressed {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+StatusBarSpaceInfo QToolButton::menu-indicator {
+    image: none;
+    width: 0px;
+}

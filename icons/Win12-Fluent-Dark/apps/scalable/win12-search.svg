@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="glassLens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#dce4f2" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="glassFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#dce4f2" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="slateHandle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b929e"/>
+      <stop offset="100%" stop-color="#52565e"/>
+    </linearGradient>
+  </defs>
+  <!-- Glassmorphic Fluent Search Icon matching win12-taskview.svg aesthetic & visual weight -->
+  <line x1="39.5" y1="39.5" x2="52" y2="52" stroke="url(#slateHandle)" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="28" cy="28" r="15.5" fill="url(#glassFill)" stroke="url(#glassLens)" stroke-width="4.5"/>
+</svg>

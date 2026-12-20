@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Description": "Frosted-glass Plasma 6 style that adapts dynamically to any KDE color scheme and accent color.",
+        "Id": "Win12-Adaptive",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Adaptive",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "5.0"
+}

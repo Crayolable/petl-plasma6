@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LayoutTemplate",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Description": "Non-stretched, centered auto-sizing floating single-island taskbar.",
+        "Id": "com.win12.layout.minimal",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Minimal Floating Taskbar",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-ContainmentCategories": [
+        "panel"
+    ],
+    "X-Plasma-Shell": "plasmashell"
+}

@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Temporary Drag & Drop file stash shelf for KDE Plasma 6.",
+        "Icon": "folder-drag-accept",
+        "Id": "com.win12.dropzone",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Dropzone",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

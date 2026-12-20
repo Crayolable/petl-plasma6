@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight Glass Theme Project"
+            }
+        ],
+        "Id": "Win12-Midnight-Ribbon",
+        "License": "GPL-3.0-or-later",
+        "Name": "Midnight Glass Midnight Ribbon",
+        "Version": "1.0.0"
+    }
+}

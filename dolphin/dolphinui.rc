@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gui name="dolphin" version="46" xmlns="http://www.kde.org/standards/kxmlgui/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.kde.org/standards/kxmlgui/1.0 http://www.kde.org/standards/kxmlgui/1.0/kxmlgui.xsd">
+  <!-- Single-row navigation, address bar, and primary controls -->
+  <ToolBar name="mainToolBar" iconText="icononly" noMerge="1">
+    <text>Main Toolbar</text>
+    <Action name="go_back"/>
+    <Action name="go_forward"/>
+    <Action name="go_up"/>
+    <Action name="view_redisplay"/>
+    <Action name="url_navigators"/>
+    <Action name="edit_find"/>
+    <Action name="new_menu"/>
+    <Action name="sort"/>
+    <Action name="view_mode"/>
+    <Action name="split_view"/>
+    <Action name="show_information_panel"/>
+    <Action name="hamburger_menu"/>
+  </ToolBar>
+</gui>

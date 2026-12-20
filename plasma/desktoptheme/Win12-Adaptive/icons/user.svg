@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 128 64">
+  <defs>
+    <style id="current-color-scheme" type="text/css">
+      .ColorScheme-Text { color: #f2f6ff; }
+    </style>
+  </defs>
+
+  <!-- 22x22 (default user-desktop & 22-22-user-desktop) -->
+  <g id="user-desktop" transform="translate(0, 0)">
+    <rect x="0" y="0" width="22" height="22" fill="none"/>
+    <path d="M 5,5 C 3.895,5 3,5.895 3,7 L 3,15 C 3,16.105 3.895,17 5,17 L 17,17 C 18.105,17 19,16.105 19,15 L 19,7 C 19,5.895 18.105,5 17,5 Z M 5,6.3 L 17,6.3 C 17.387,6.3 17.7,6.613 17.7,7 L 17.7,15 C 17.7,15.387 17.387,15.7 17,15.7 L 5,15.7 C 4.613,15.7 4.3,15.387 4.3,15 L 4.3,7 C 4.3,6.613 4.613,6.3 5,6.3 Z" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="7.5" y="13.2" width="7" height="1.3" rx="0.65" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+
+  <g id="22-22-user-desktop" transform="translate(24, 0)">
+    <rect x="0" y="0" width="22" height="22" fill="none"/>
+    <path d="M 5,5 C 3.895,5 3,5.895 3,7 L 3,15 C 3,16.105 3.895,17 5,17 L 17,17 C 18.105,17 19,16.105 19,15 L 19,7 C 19,5.895 18.105,5 17,5 Z M 5,6.3 L 17,6.3 C 17.387,6.3 17.7,6.613 17.7,7 L 17.7,15 C 17.7,15.387 17.387,15.7 17,15.7 L 5,15.7 C 4.613,15.7 4.3,15.387 4.3,15 L 4.3,7 C 4.3,6.613 4.613,6.3 5,6.3 Z" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="7.5" y="13.2" width="7" height="1.3" rx="0.65" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+
+  <!-- 16x16 -->
+  <g id="16-16-user-desktop" transform="translate(48, 0)">
+    <rect x="0" y="0" width="16" height="16" fill="none"/>
+    <path d="M 3.5,3.5 C 2.67,3.5 2,4.17 2,5 L 2,11 C 2,11.83 2.67,12.5 3.5,12.5 L 12.5,12.5 C 13.33,12.5 14,11.83 14,11 L 14,5 C 14,4.17 13.33,3.5 12.5,3.5 Z M 3.5,4.6 L 12.5,4.6 C 12.72,4.6 12.9,4.78 12.9,5 L 12.9,11 C 12.9,11.22 12.72,11.4 12.5,11.4 L 3.5,11.4 C 3.28,11.4 3.1,11.22 3.1,11 L 3.1,5 C 3.1,4.78 3.28,4.6 3.5,4.6 Z" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="5.5" y="9.4" width="5" height="1.1" rx="0.55" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+
+  <!-- 32x32 -->
+  <g id="32-32-user-desktop" transform="translate(0, 26)">
+    <rect x="0" y="0" width="32" height="32" fill="none"/>
+    <path d="M 8,8 C 6.343,8 5,9.343 5,11 L 5,21 C 5,22.657 6.343,24 8,24 L 24,24 C 25.657,24 27,22.657 27,21 L 27,11 C 27,9.343 25.657,8 24,8 Z M 8,9.6 L 24,9.6 C 24.773,9.6 25.4,10.227 25.4,11 L 25.4,21 C 25.4,21.773 24.773,22.4 24,22.4 L 8,22.4 C 7.227,22.4 6.6,21.773 6.6,21 L 6.6,11 C 6.6,10.227 7.227,9.6 8,9.6 Z" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="11.5" y="19.0" width="9" height="1.6" rx="0.8" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+
+  <!-- 48x48 -->
+  <g id="48-48-user-desktop" transform="translate(36, 16)">
+    <rect x="0" y="0" width="48" height="48" fill="none"/>
+    <path d="M 12,12 C 9.79,12 8,13.79 8,16 L 8,32 C 8,34.21 9.79,36 12,36 L 36,36 C 38.21,36 40,34.21 40,32 L 40,16 C 40,13.79 38.21,12 36,12 Z M 12,14.2 L 36,14.2 C 36.99,14.2 37.8,15.01 37.8,16 L 37.8,32 C 37.8,32.99 36.99,33.8 36,33.8 L 12,33.8 C 11.01,33.8 10.2,32.99 10.2,32 L 10.2,16 C 10.2,15.01 11.01,14.2 12,14.2 Z" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="17" y="29" width="14" height="2.2" rx="1.1" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Highlight { color: #4cc2ff; } .ColorScheme-Text { color: #f2f6ff; }</style>
+    <linearGradient id="topShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="backShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+  <!-- Back Folder Tab (Adapts to active KDE Accent Color) -->
+  <path d="M 6,14 A 5,5 0 0 1 11,9 L 23.5,9 A 5,5 0 0 1 27.3,10.8 L 30.2,14.2 A 3,3 0 0 0 32.5,15.3 L 53,15.3 A 5,5 0 0 1 58,20.3 L 58,50 A 5,5 0 0 1 53,55 L 11,55 A 5,5 0 0 1 6,50 Z" style="fill:currentColor" class="ColorScheme-Highlight"/>
+  <path d="M 6,14 A 5,5 0 0 1 11,9 L 23.5,9 A 5,5 0 0 1 27.3,10.8 L 30.2,14.2 A 3,3 0 0 0 32.5,15.3 L 53,15.3 A 5,5 0 0 1 58,20.3 L 58,50 A 5,5 0 0 1 53,55 L 11,55 A 5,5 0 0 1 6,50 Z" fill="url(#backShade)"/>
+  <!-- Front Folder Leaf -->
+  <rect x="6" y="19" width="52" height="36" rx="5" style="fill:currentColor" class="ColorScheme-Highlight"/>
+  <rect x="6" y="19" width="52" height="36" rx="5" fill="url(#topShade)"/>
+  <!-- Specular Top Edge -->
+  <rect x="7" y="19.5" width="50" height="1" rx="0.5" fill="#ffffff" fill-opacity="0.35"/>
+</svg>

@@ -1,0 +1,22 @@
+/* Optional user-space GTK3/GTK4 Dark frosted tokens for Bazzite Flatpak & GTK apps */
+@define-color window_bg_color #202020;
+@define-color window_fg_color #f3f3f3;
+@define-color view_bg_color #191919;
+@define-color view_fg_color #f3f3f3;
+@define-color headerbar_bg_color #202020;
+@define-color headerbar_fg_color #f3f3f3;
+@define-color card_bg_color rgba(255, 255, 255, 0.06);
+@define-color popover_bg_color #242424;
+@define-color popover_fg_color #f3f3f3;
+@define-color accent_bg_color #4cc2ff;
+@define-color accent_color #4cc2ff;
+@define-color accent_fg_color #0c0c0c;
+
+window.csd {
+    border-radius: 12px;
+}
+
+headerbar button.close:hover {
+    background-color: #c42b1c;
+    color: #ffffff;
+}
