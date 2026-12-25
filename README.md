@@ -116,8 +116,7 @@ Creates a clean distributable `dist/midnight-glass-dark-plasma6-v1.0.0.tar.gz` a
 ---
 
 ## AI ACKNOWLEDGEMENT
-This theme was vibe coded, though I tried to be thorough with my bug-testing.
-Found to work on Arch 6.8, Debian 13, Fedora 45 & Kubuntu 26.04.
+This theme was created with Claude. 
 
 ## License
 
